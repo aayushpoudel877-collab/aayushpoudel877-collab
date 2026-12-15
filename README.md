@@ -7,7 +7,7 @@ I build machine learning projects in Python and web apps in JavaScript. I also d
 | Project | What it does | Stack |
 |---|---|---|
 | [MeroKrishi](https://github.com/aayushpoudel877-collab/MeroKrishi) | Recommends crops and forecasts vegetable prices 7 days ahead for Nepali farmers | Python, scikit-learn |
-| [PatchAtlas](https://github.com/aayushpoudel877-collab/patchatlas) | Local security review for Python code with ML triage | Python, JavaScript |
+| [Hisab Kitab](https://github.com/aayushpoudel877-collab/patchatlas) | Bill and repayment ledger in rupees with on-device OCR ([open the app](https://aayushpoudel877-collab.github.io/patchatlas/)) | JavaScript, Tesseract.js |
 | [SentinelVision](https://github.com/aayushpoudel877-collab/sentinelvision-waste-classifier) | Sorts waste photos into six classes | PyTorch, FastAPI, Docker |
 | [Nexus](https://github.com/aayushpoudel877-collab/nexus-ai-platform) | Builds, deploys and monitors ML models with little manual work | Python |
 | [GRE Study Room](https://github.com/aayushpoudel877-collab/gre-study-room) | Adaptive GRE practice in the browser | JavaScript |
