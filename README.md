@@ -2,6 +2,8 @@
 
 I build machine learning projects in Python and web apps in JavaScript. I also do graphic design and video editing.
 
+Website: [aayushpoudel877-collab.github.io](https://aayushpoudel877-collab.github.io)
+
 ### Projects
 
 | Project | What it does | Stack |
